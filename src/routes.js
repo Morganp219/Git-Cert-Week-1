@@ -13,7 +13,7 @@ router.get("/echo", (req, res) => {
   if (!msg) {
     return res.status(400).json({ error: "Missing msg query param" });
   }
-  res.json({ echo: msg });
+  res.json({ status: 200, echo: msg });
 });
 
 
