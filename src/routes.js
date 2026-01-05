@@ -5,8 +5,9 @@ const router = express.Router();
 
 // Health check
 router.get("/health", (req, res) => {
-  res.json({ ok: true });
+  res.json({ ok: true, service: "gitflow-demo-node" });
 });
+
 
 // Welcome route
 router.get("/", (req, res) => {
