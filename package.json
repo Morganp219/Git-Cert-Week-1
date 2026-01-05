@@ -1,0 +1,28 @@
+{
+  "name": "git-cert-week-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Morganp219/Git-Cert-Week-1.git"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Morganp219/Git-Cert-Week-1/issues"
+  },
+  "homepage": "https://github.com/Morganp219/Git-Cert-Week-1#readme"
+}
