@@ -1,6 +1,6 @@
 function formatMessage(msg) {
-  // baseline format (we’ll change this later to create a conflict)
-  return `[app] ${msg}`;
+  // Feature branch chooses a new style:
+  return `✅ ${msg}`;
 }
 
 module.exports = { formatMessage };
