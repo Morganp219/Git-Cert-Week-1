@@ -1,6 +1,6 @@
 function formatMessage(msg) {
-  // baseline format (we’ll change this later to create a conflict)
-  return `[app] ${msg}`;
+  // Bugfix branch chooses a DIFFERENT new style:
+  return `[GFD] ${msg}`;
 }
 
 module.exports = { formatMessage };
